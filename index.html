@@ -148,7 +148,7 @@ p.ex1 {
 <p class="ex1" id="F1Example_InText">So far, this article has looked at how AI can be used in CFD simulations, but how is it used in F1? F1 provided AWS with a front wing design, and AI then picked which wing designs to test next, learning from each result. AWS reports that it found roughly 2.5% more downforce in 12 rounds of testing, compared with the 25 simulations normally needed (<a href="#ref-HermosoMoreno2022">Hermoso Moreno, 2022</a>). With the help of AI, the number of test runs can be reduced, as we have seen. This is very good for F1 teams because they can use their remaining tests on more types of parts meaning they get more out of testing overall.</p>
 
 <p class="ex1"><b>Table 1: Comparison of the three ways AI is used to support aerodynamic design</b></p>
-<table style="width: 100%; max-width: 900px;">
+<table id="Table_InText" style="width: 100%; max-width: 900px;">
   <tr>
     <th>Source</th>
     <th>What the AI does</th>
@@ -210,8 +210,9 @@ p.ex1 {
     const AccuracyCount = displayWordCount("Accuracy_InText");
     const F1ExampleCount = displayWordCount("F1Example_InText");
     const ConclusionCount = displayWordCount("Conclusion_InText");
+    const TableCount = displayWordCount("Table_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + BackgroundCount + PredictionsCount + AccuracyCount + F1ExampleCount + ConclusionCount;
+    const totalWordCount = IntroductionCount + BackgroundCount + PredictionsCount + AccuracyCount + F1ExampleCount + ConclusionCount + TableCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
